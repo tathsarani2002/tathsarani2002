@@ -37,9 +37,9 @@ C-based Customer Management System using a Singly Linked List for customer recor
 
 📜 Certifications
 
-Computer Literacy – Open University of Sri Lanka
-Agile Project Management(Online Course) - HP Lite
-Critical thinking(Online Course) - HP Lite
+Computer Literacy – Open University of Sri Lanka|
+Agile Project Management(Online Course) - HP Lite|
+Critical thinking(Online Course) - HP Lite|
 English Language Course – SELEGA College
 
 🔗 Connect With Me
